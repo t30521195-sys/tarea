@@ -1,0 +1,655 @@
+[18May2026 04:43:56.508] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.4.20, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[18May2026 04:43:56.513] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.18 by Ubuntu; OS Linux arch amd64 version 6.8.0-1044-azure
+[18May2026 04:43:56.865] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[18May2026 04:43:56.916] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspaces/tarea/servidor_minecraft/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[18May2026 04:43:57.215] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/tarea/servidor_minecraft/libraries/net/minecraftforge/fmlcore/1.20.1-47.4.20/fmlcore-1.20.1-47.4.20.jar is missing mods.toml file
+[18May2026 04:43:57.217] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/tarea/servidor_minecraft/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.20/javafmllanguage-1.20.1-47.4.20.jar is missing mods.toml file
+[18May2026 04:43:57.218] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/tarea/servidor_minecraft/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.20/lowcodelanguage-1.20.1-47.4.20.jar is missing mods.toml file
+[18May2026 04:43:57.219] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/tarea/servidor_minecraft/libraries/net/minecraftforge/mclanguage/1.20.1-47.4.20/mclanguage-1.20.1-47.4.20.jar is missing mods.toml file
+[18May2026 04:43:57.396] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 12 dependencies adding them to mods collection
+[18May2026 04:43:59.522] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[18May2026 04:43:59.602] [main/ERROR] [mixin/]: Mixin config yacl.mixins.json does not specify "minVersion" property
+[18May2026 04:43:59.653] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [com.sonicether.soundphysics.MixinConnector]
+[18May2026 04:43:59.656] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[18May2026 04:43:59.665] [main/WARN] [mixin/]: Reference map 'mimicer.refmap.json' for themimic_er.mixins.json could not be read. If this is a development environment you can ignore this message
+[18May2026 04:43:59.802] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 83 options available, 0 override(s) found
+[18May2026 04:43:59.821] [main/WARN] [mixin/]: Reference map 'mixins.apollyon.refmap.json' for mixins.apollyon.json could not be read. If this is a development environment you can ignore this message
+[18May2026 04:44:00.035] [main/INFO] [net.minecraftforge.coremod.CoreMod.placebo/COREMODLOG]: Patching IForgeItemStack#getEnchantmentLevel
+[18May2026 04:44:00.078] [main/INFO] [net.minecraftforge.coremod.CoreMod.placebo/COREMODLOG]: Patching IForgeItemStack#getEnchantmentLevel
+[18May2026 04:44:00.405] [main/INFO] [memoryleakfix/]: [MemoryLeakFix] Will be applying 1 memory leak fixes!
+[18May2026 04:44:00.406] [main/INFO] [memoryleakfix/]: [MemoryLeakFix] Currently enabled memory leak fixes: [biomeTemperatureLeak]
+[18May2026 04:44:00.466] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.6).
+[18May2026 04:44:01.693] [main/INFO] [net.minecraftforge.coremod.CoreMod.placebo/COREMODLOG]: Patching IForgeItemStack#getEnchantmentLevel
+[18May2026 04:44:01.695] [main/INFO] [net.minecraftforge.coremod.CoreMod.placebo/COREMODLOG]: Patching IForgeItemStack#getEnchantmentLevel
+[18May2026 04:44:02.839] [main/INFO] [net.minecraftforge.coremod.CoreMod.placebo/COREMODLOG]: Patching IForgeItemStack#getEnchantmentLevel
+[18May2026 04:44:02.840] [main/INFO] [net.minecraftforge.coremod.CoreMod.placebo/COREMODLOG]: Patching IForgeItemStack#getEnchantmentLevel
+[18May2026 04:44:06.077] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.20, for MC 1.20.1 with MCP 20230612.114412
+[18May2026 04:44:06.078] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.20 Initialized
+[18May2026 04:44:06.910] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Deserializing YACLConfig from '/workspaces/tarea/servidor_minecraft/config/yacl.json5'
+[18May2026 04:44:08.151] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/jeg-common.toml is not correct. Correcting
+[18May2026 04:44:08.152] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.152] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.152] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.152] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.enableBlockRemovalOnExplosions was corrected from null to its default, true. 
+[18May2026 04:44:08.153] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.enableGlassBreaking was corrected from null to its default, true. 
+[18May2026 04:44:08.153] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.enableWoodBreaking was corrected from null to its default, true. 
+[18May2026 04:44:08.153] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.enableStoneBreaking was corrected from null to its default, true. 
+[18May2026 04:44:08.153] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.fragileBlockDrops was corrected from null to its default, true. 
+[18May2026 04:44:08.154] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.fragileBlockBreakChance was corrected from null to its default, 1.0. 
+[18May2026 04:44:08.154] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.woodBaseBreakChance was corrected from null to its default, 0.1. 
+[18May2026 04:44:08.154] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.stoneBaseBreakChance was corrected from null to its default, 0.05. 
+[18May2026 04:44:08.154] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.setFireToBlocks was corrected from null to its default, true. 
+[18May2026 04:44:08.154] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.griefing.extinguishFire was corrected from null to its default, true. 
+[18May2026 04:44:08.154] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.drawAnimation was corrected from null to its default, true. 
+[18May2026 04:44:08.155] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.dynamicLightsOnShooting was corrected from null to its default, true. 
+[18May2026 04:44:08.155] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.mobDynamicLightsOnShooting was corrected from null to its default, true. 
+[18May2026 04:44:08.155] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.bulletProtection was corrected from null to its default, 10. 
+[18May2026 04:44:08.155] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.mobsDropHelmets was corrected from null to its default, true. 
+[18May2026 04:44:08.155] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.playersDropHelmets was corrected from null to its default, true. 
+[18May2026 04:44:08.155] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.gunDurability was corrected from null to its default, true. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.gunJamming was corrected from null to its default, true. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.gunAdvantage was corrected from null to its default, true. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.gunModifiers was corrected from null to its default, true. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.underwaterFiring was corrected from null to its default, false. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.growBoundingBoxAmount was corrected from null to its default, 0.3. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.enableHeadShots was corrected from null to its default, true. 
+[18May2026 04:44:08.156] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.criticalDamageMultiplier was corrected from null to its default, 1.5. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.ignoreLeaves was corrected from null to its default, true. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.enableKnockback was corrected from null to its default, true. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.knockbackStrength was corrected from null to its default, 0.15. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.improvedHitboxes was corrected from null to its default, false. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.rocketRiding was corrected from null to its default, true. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.allowFlashlights was corrected from null to its default, true. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.flashlightDistance was corrected from null to its default, 32. 
+[18May2026 04:44:08.157] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.glowingLaserPointers was corrected from null to its default, true. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.overrideHideMedals was corrected from null to its default, false. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gameplay.maxResonanceLevel was corrected from null to its default, 4. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.bossEnchants was corrected from null to its default, true. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.maxWitheredLevel was corrected from null to its default, 2. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.bossRequirements was corrected from null to its default, true. 
+[18May2026 04:44:08.158] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.booSpawning was corrected from null to its default, true. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.ghoulSpawning was corrected from null to its default, true. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.trumpetSpawning was corrected from null to its default, true. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.creepersDropLiveGrenades was corrected from null to its default, true. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.entitiesDropEchoShards was corrected from null to its default, true. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.playerGunfireVolume was corrected from null to its default, 8. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.world.mobGunfireVolume was corrected from null to its default, 8. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.159] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.gunnerMobSpawning was corrected from null to its default, true. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.explosiveMobs was corrected from null to its default, true. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.dropAmmo was corrected from null to its default, true. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.eliteSpawning was corrected from null to its default, true. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.eliteChance was corrected from null to its default, 0.3. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.horsemen was corrected from null to its default, true. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.minimunDays was corrected from null to its default, 4. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.initialChance was corrected from null to its default, 1. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.chanceIncrement was corrected from null to its default, 1. 
+[18May2026 04:44:08.160] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.maxChance was corrected from null to its default, 50. 
+[18May2026 04:44:08.161] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.terrorPhantomDestroyBlocks was corrected from null to its default, false. 
+[18May2026 04:44:08.161] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.phantomSwarm was corrected from null to its default, true. 
+[18May2026 04:44:08.161] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.phantomGunnersReplacePhantoms was corrected from null to its default, true. 
+[18May2026 04:44:08.161] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.gunnerMobPatrols was corrected from null to its default, true. 
+[18May2026 04:44:08.161] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.patrolIntervalDays was corrected from null to its default, 5. 
+[18May2026 04:44:08.161] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.randomIntervalMinTicks was corrected from null to its default, 12000. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.randomIntervalMaxTicks was corrected from null to its default, 24000. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.minimumDaysForPatrols was corrected from null to its default, 5. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.gunnerMobRaids was corrected from null to its default, true. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.raidSupportMobs was corrected from null to its default, true. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.raidIntervalDays was corrected from null to its default, 30. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.randomRaidIntervalMinTicks was corrected from null to its default, 12000. 
+[18May2026 04:44:08.162] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.randomRaidIntervalMaxTicks was corrected from null to its default, 24000. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.minimumDaysForRaids was corrected from null to its default, 15. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.gunner_config.factions was corrected from null to its default, [night_of_the_undead|1|minecraft:zombie,minecraft:zombie_villager,minecraft:husk|jeg:custom_smg,jeg:waterpipe_shotgun|jeg:revolver|jeg:double_barrel_shotgun, the_rattlers|2|minecraft:skeleton,minecraft:stray|jeg:custom_smg|jeg:semi_auto_rifle|jeg:bolt_action_rifle,jeg:semi_auto_rifle, nosy_business|3|minecraft:pillager,minecraft:vindicator|jeg:pump_shotgun|jeg:semi_auto_rifle,jeg:assault_rifle|jeg:repeating_shotgun,jeg:service_rifle, bad_piggies|2|minecraft:piglin,minecraft:piglin_brute|jeg:double_barrel_shotgun,jeg:waterpipe_shotgun|jeg:assault_rifle,jeg:semi_auto_rifle|jeg:hollenfire_mk2, hell_hogs|3|minecraft:zombified_piglin,minecraft:wither_skeleton|jeg:custom_smg,jeg:waterpipe_shotgun,jeg:double_barrel_shotgun|jeg:assault_rifle,jeg:semi_auto_rifle|jeg:soulhunter_mk2, lost_souls|3|jeg:ghoul|jeg:waterpipe_shotgun,jeg:revolver|jeg:custom_smg,jeg:assault_rifle,jeg:semi_auto_rifle|jeg:blossom_rifle,jeg:service_rifle,jeg:infantry_rifle]. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.network was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.network.firstJoinMessages was corrected from null to its default, true. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.network.projectileTrackingRange was corrected from null to its default, 200.0. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.aggro_mobs was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.163] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.aggro_mobs.enabled was corrected from null to its default, true. 
+[18May2026 04:44:08.164] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.aggro_mobs.angerHostileMobs was corrected from null to its default, true. 
+[18May2026 04:44:08.164] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.aggro_mobs.unsilencedRange was corrected from null to its default, 20.0. 
+[18May2026 04:44:08.164] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.aggro_mobs.exemptMobs was corrected from null to its default, []. 
+[18May2026 04:44:08.164] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.fleeing_mobs was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.164] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.fleeing_mobs.enabled was corrected from null to its default, true. 
+[18May2026 04:44:08.165] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.fleeing_mobs.unsilencedRange was corrected from null to its default, 50.0. 
+[18May2026 04:44:08.165] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.fleeing_mobs.silencedRange was corrected from null to its default, 20.0. 
+[18May2026 04:44:08.165] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.fleeing_mobs.fleeingEntities was corrected from null to its default, [minecraft:cow, minecraft:sheep, minecraft:pig, minecraft:chicken, minecraft:wolf, minecraft:axolotl, minecraft:cat, minecraft:frog, minecraft:fox, minecraft:allay, minecraft:rabbit, minecraft:horse, minecraft:villager, minecraft:bee, minecraft:parrot, minecraft:turtle, minecraft:donkey, minecraft:mule, minecraft:llama, minecraft:panda, minecraft:mooshroom, minecraft:strider, minecraft:ocelot, minecraft:bat, minecraft:squid, minecraft:glow_squid, minecraft:camel]. 
+[18May2026 04:44:08.165] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.missiles was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.165] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.missiles.explosionRadius was corrected from null to its default, 5.0. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.grenades was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.grenades.explosionRadius was corrected from null to its default, 5.0. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria.radius was corrected from null to its default, 15.0. 
+[18May2026 04:44:08.166] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria.durationMax was corrected from null to its default, 220. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria.durationMin was corrected from null to its default, 10. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria.angleEffect was corrected from null to its default, 170.0. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria.angleAttenuationMax was corrected from null to its default, 0.75. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.effect_criteria.raytraceOpaqueBlocks was corrected from null to its default, true. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.blind.blindMobs was corrected from null to its default, true. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.167] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria.radius was corrected from null to its default, 15.0. 
+[18May2026 04:44:08.168] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria.durationMax was corrected from null to its default, 280. 
+[18May2026 04:44:08.168] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria.durationMin was corrected from null to its default, 100. 
+[18May2026 04:44:08.168] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria.angleEffect was corrected from null to its default, 360.0. 
+[18May2026 04:44:08.168] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria.angleAttenuationMax was corrected from null to its default, 0.75. 
+[18May2026 04:44:08.168] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.effect_criteria.raytraceOpaqueBlocks was corrected from null to its default, true. 
+[18May2026 04:44:08.168] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.stun_grenades.deafen.panicMobs was corrected from null to its default, true. 
+[18May2026 04:44:08.169] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.smoke_grenades was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.169] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.smoke_grenades.smokeGrenadeCloudDiameter was corrected from null to its default, 6.0. 
+[18May2026 04:44:08.169] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.smoke_grenades.smokeGrenadeDamage was corrected from null to its default, 0.0. 
+[18May2026 04:44:08.169] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.smoke_grenades.smokeGrenadeCloudDuration was corrected from null to its default, 20.0. 
+[18May2026 04:44:08.169] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.projectile_spread was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.170] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.projectile_spread.spreadThreshold was corrected from null to its default, 300. 
+[18May2026 04:44:08.170] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key common.projectile_spread.maxCount was corrected from null to its default, 10. 
+[18May2026 04:44:08.179] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/bloodmoon-common.toml is not correct. Correcting
+[18May2026 04:44:08.180] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key general was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.180] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key general.scanDepth was corrected from null to its default, 30. 
+[18May2026 04:44:08.180] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key general.chunksPerBatch was corrected from null to its default, 6. 
+[18May2026 04:44:08.180] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key general.delayPerBatch was corrected from null to its default, 4. 
+[18May2026 04:44:08.180] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key general.pendingChunkScansPerTick was corrected from null to its default, 3. 
+[18May2026 04:44:08.181] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key general.torchScanRange was corrected from null to its default, 20. 
+[18May2026 04:44:08.201] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/TFTH-Data.toml is not correct. Correcting
+[18May2026 04:44:08.202] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Human Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|60|1|1]. 
+[18May2026 04:44:08.204] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Villager Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|60|1|1]. 
+[18May2026 04:44:08.205] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Vindicator Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|80|1|2]. 
+[18May2026 04:44:08.205] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Pillager Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|60|1|2]. 
+[18May2026 04:44:08.206] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Infector Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|50|1|1]. 
+[18May2026 04:44:08.207] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Pig Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|50|1|1]. 
+[18May2026 04:44:08.208] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Cow Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|60|1|2]. 
+[18May2026 04:44:08.209] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Sheep Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|50|1|1]. 
+[18May2026 04:44:08.209] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Dog Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|80|1|3]. 
+[18May2026 04:44:08.210] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Mutant Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|1|2, the_flesh_that_hates:mutant_hand|20|1|1]. 
+[18May2026 04:44:08.211] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Brute I Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|1|4]. 
+[18May2026 04:44:08.212] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Human Head Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|30|1|1]. 
+[18May2026 04:44:08.212] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Piece Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|20|1|1]. 
+[18May2026 04:44:08.213] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Hunter I Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|1|3, the_flesh_that_hates:mutant_hand|30|1|1]. 
+[18May2026 04:44:08.216] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Hunter II Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|1|3, the_flesh_that_hates:mutant_hand|30|1|1]. 
+[18May2026 04:44:08.217] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Hysterizer Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|2|4, the_flesh_that_hates:mutated_flesh|50|1|2, the_flesh_that_hates:damned_flesh_eye|5|1|1]. 
+[18May2026 04:44:08.217] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Suffer Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|20|1|1, the_flesh_that_hates:mutant_hand|80|1|2]. 
+[18May2026 04:44:08.218] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Boomer Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|1|3]. 
+[18May2026 04:44:08.218] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Howler Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|2|3, the_flesh_that_hates:damned_flesh_eye|10|1|1]. 
+[18May2026 04:44:08.219] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Unseen Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|6|10, the_flesh_that_hates:mutated_flesh|70|2|3, the_flesh_that_hates:flesh_heart|30|1|1]. 
+[18May2026 04:44:08.219] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Community Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|8|12, the_flesh_that_hates:mutant_hand|80|3|5]. 
+[18May2026 04:44:08.220] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Justice Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|3|3]. 
+[18May2026 04:44:08.220] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Cocoon Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|30|1|1]. 
+[18May2026 04:44:08.221] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Servant Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|70|1|2]. 
+[18May2026 04:44:08.221] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Incubator Embryo Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|1|3, the_flesh_that_hates:mutated_flesh|100|1|2, the_flesh_that_hates:flesh_heart|10|1|1]. 
+[18May2026 04:44:08.222] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Flesh Incubator Enlightenment Loot was corrected from null to its default, [the_flesh_that_hates:piece_of_flesh|100|14|20, the_flesh_that_hates:mutated_flesh|100|3|5, the_flesh_that_hates:flesh_heart|50|1|1]. 
+[18May2026 04:44:08.224] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/SirenHead.toml is not correct. Correcting
+[18May2026 04:44:08.225] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.225] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Break leaves was corrected from null to its default, true. 
+[18May2026 04:44:08.225] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Destroy Blocks with melee was corrected from null to its default, true. 
+[18May2026 04:44:08.225] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Min waiting time was corrected from null to its default, 3000.0. 
+[18May2026 04:44:08.226] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Max waiting time was corrected from null to its default, 5000.0. 
+[18May2026 04:44:08.226] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Min stalking time was corrected from null to its default, 4000.0. 
+[18May2026 04:44:08.226] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Max stalking time was corrected from null to its default, 6000.0. 
+[18May2026 04:44:08.227] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Min spawn delay was corrected from null to its default, 14000.0. 
+[18May2026 04:44:08.227] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key General.Max spawn delay was corrected from null to its default, 18000.0. 
+[18May2026 04:44:08.230] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/TMFTSconfig.toml is not correct. Correcting
+[18May2026 04:44:08.231] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.231] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.enable_events was corrected from null to its default, true. 
+[18May2026 04:44:08.232] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.global_cooldown was corrected from null to its default, 100. 
+[18May2026 04:44:08.232] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.screenshake_chance was corrected from null to its default, 1001. 
+[18May2026 04:44:08.233] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.screenshake_cooldown was corrected from null to its default, 600. 
+[18May2026 04:44:08.233] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.attack_chance was corrected from null to its default, 1000. 
+[18May2026 04:44:08.233] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.attack_cooldown was corrected from null to its default, 1200. 
+[18May2026 04:44:08.233] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.subtle_event_chance was corrected from null to its default, 1. 
+[18May2026 04:44:08.233] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.subtle_event_cooldown was corrected from null to its default, 300. 
+[18May2026 04:44:08.234] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.sound_event_chance was corrected from null to its default, 12. 
+[18May2026 04:44:08.234] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.sound_event_cooldown was corrected from null to its default, 400. 
+[18May2026 04:44:08.234] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.vision_event_chance was corrected from null to its default, 50. 
+[18May2026 04:44:08.234] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.vision_event_cooldown was corrected from null to its default, 1200. 
+[18May2026 04:44:08.235] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.special_event_chance was corrected from null to its default, 53. 
+[18May2026 04:44:08.235] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.special_event_cooldown was corrected from null to its default, 2400. 
+[18May2026 04:44:08.236] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.torch_event_chance was corrected from null to its default, 100. 
+[18May2026 04:44:08.236] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Event Settings.torch_event_cooldown was corrected from null to its default, 600. 
+[18May2026 04:44:08.237] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.238] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.enable_sleep_paralysis was corrected from null to its default, true. 
+[18May2026 04:44:08.238] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.sleep_paralysis_chance was corrected from null to its default, 15. 
+[18May2026 04:44:08.238] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.sleep_paralysis_min_day was corrected from null to its default, 3. 
+[18May2026 04:44:08.239] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.enable_knifer was corrected from null to its default, true. 
+[18May2026 04:44:08.239] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.knifer_chance was corrected from null to its default, 1. 
+[18May2026 04:44:08.239] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.knifer_min_day was corrected from null to its default, 5. 
+[18May2026 04:44:08.239] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.knifer_min_pills was corrected from null to its default, 5. 
+[18May2026 04:44:08.240] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.spawn_cooldown was corrected from null to its default, 2500. 
+[18May2026 04:44:08.240] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.knifer_max_light was corrected from null to its default, 7. 
+[18May2026 04:44:08.240] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.enable_doorman was corrected from null to its default, true. 
+[18May2026 04:44:08.241] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.doorman_chance was corrected from null to its default, 10. 
+[18May2026 04:44:08.241] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.doorman_min_day was corrected from null to its default, 3. 
+[18May2026 04:44:08.241] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.doorman_max_sanity was corrected from null to its default, 2. 
+[18May2026 04:44:08.242] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.enable_stalker_v1 was corrected from null to its default, true. 
+[18May2026 04:44:08.242] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.stalker_v1_min_day was corrected from null to its default, 1. 
+[18May2026 04:44:08.243] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.enable_stalker_v2 was corrected from null to its default, true. 
+[18May2026 04:44:08.243] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.stalker_v2_spawn_chance was corrected from null to its default, 25. 
+[18May2026 04:44:08.243] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.stalker_v2_min_pills was corrected from null to its default, 3. 
+[18May2026 04:44:08.243] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.stalker_v2_check_interval was corrected from null to its default, 200. 
+[18May2026 04:44:08.244] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.enable_man_itself was corrected from null to its default, true. 
+[18May2026 04:44:08.244] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.man_itself_chance was corrected from null to its default, 1000. 
+[18May2026 04:44:08.244] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.man_itself_min_day was corrected from null to its default, 3. 
+[18May2026 04:44:08.244] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.man_itself_required_sanity was corrected from null to its default, 0. 
+[18May2026 04:44:08.245] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Entity Settings.man_itself_spawn_distance was corrected from null to its default, 5. 
+[18May2026 04:44:08.245] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects Settings was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.245] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects Settings.enable_vignette was corrected from null to its default, true. 
+[18May2026 04:44:08.246] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects Settings.enable_desaturation was corrected from null to its default, true. 
+[18May2026 04:44:08.249] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/anomaly_server.toml is not correct. Correcting
+[18May2026 04:44:08.250] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.250] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_shadow was corrected from null to its default, true. 
+[18May2026 04:44:08.250] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_hunt_shadow was corrected from null to its default, true. 
+[18May2026 04:44:08.251] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_haunt was corrected from null to its default, true. 
+[18May2026 04:44:08.251] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_find was corrected from null to its default, true. 
+[18May2026 04:44:08.251] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_peek was corrected from null to its default, true. 
+[18May2026 04:44:08.252] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_look was corrected from null to its default, true. 
+[18May2026 04:44:08.252] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_hunt was corrected from null to its default, true. 
+[18May2026 04:44:08.252] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_chase was corrected from null to its default, true. 
+[18May2026 04:44:08.253] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_fool was corrected from null to its default, true. 
+[18May2026 04:44:08.253] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_statue was corrected from null to its default, true. 
+[18May2026 04:44:08.254] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_darkness was corrected from null to its default, true. 
+[18May2026 04:44:08.254] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_cow was corrected from null to its default, true. 
+[18May2026 04:44:08.254] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_spectator was corrected from null to its default, true. 
+[18May2026 04:44:08.255] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.anomaly_happy was corrected from null to its default, true. 
+[18May2026 04:44:08.256] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.min_spawn_cooldown was corrected from null to its default, 300.0. 
+[18May2026 04:44:08.256] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.max_spawn_cooldown was corrected from null to its default, 1200.0. 
+[18May2026 04:44:08.256] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.overworld_spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.257] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.nether_spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.257] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawning.end_spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.259] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.259] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.sleep_events was corrected from null to its default, true. 
+[18May2026 04:44:08.259] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.night_events was corrected from null to its default, true. 
+[18May2026 04:44:08.259] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.night_event_chance was corrected from null to its default, 0.05. 
+[18May2026 04:44:08.260] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.start_time was corrected from null to its default, 7.0. 
+[18May2026 04:44:08.260] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.max_phase was corrected from null to its default, 100.0. 
+[18May2026 04:44:08.260] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.totem_crash was corrected from null to its default, true. 
+[18May2026 04:44:08.260] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Other was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.260] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Other.probability_multiplier was corrected from null to its default, 1.0. 
+[18May2026 04:44:08.261] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Other.true_darkness_compat was corrected from null to its default, false. 
+[18May2026 04:44:08.261] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Other.grant_totem was corrected from null to its default, true. 
+[18May2026 04:44:08.265] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/tarea/servidor_minecraft/config/DisturbedConfig.toml is not correct. Correcting
+[18May2026 04:44:08.265] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.265] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked stalking spawnrate modifier was corrected from null to its default, 9000.0. 
+[18May2026 04:44:08.266] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked behind spawnrate modifier was corrected from null to its default, 7500.0. 
+[18May2026 04:44:08.266] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked running spawnrate modifier was corrected from null to its default, 8200.0. 
+[18May2026 04:44:08.266] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.footsteps spawnrate modifier was corrected from null to its default, 8000.0. 
+[18May2026 04:44:08.266] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked chase spawn chance was corrected from null to its default, 3.0. 
+[18May2026 04:44:08.266] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked behind spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.266] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.footsteps spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.267] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked running spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.267] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked stalking spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.267] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked chase spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.267] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked turn around spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.267] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked turn around spawnrate modifier was corrected from null to its default, 9000.0. 
+[18May2026 04:44:08.267] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.minimum behind spawning cooldown was corrected from null to its default, 48000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.maximum behind spawning cooldown was corrected from null to its default, 72000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.minimum running spawning cooldown was corrected from null to its default, 48000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.maximum running spawning cooldown was corrected from null to its default, 96000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.minimum stalking spawning cooldown was corrected from null to its default, 72000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.maximum stalking spawning cooldown was corrected from null to its default, 120000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.minimum turn around spawning cooldown was corrected from null to its default, 96000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.maximum turn around spawning cooldown was corrected from null to its default, 144000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.minimum intruder spawning cooldown was corrected from null to its default, 72000.0. 
+[18May2026 04:44:08.268] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.maximum intruder spawning cooldown was corrected from null to its default, 96000.0. 
+[18May2026 04:44:08.269] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked shadow spawnrate modifier was corrected from null to its default, 10000.0. 
+[18May2026 04:44:08.269] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawns.masked shadow spawning was corrected from null to its default, true. 
+[18May2026 04:44:08.269] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.269] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.twigsnap sfx playrate modifier was corrected from null to its default, 18000.0. 
+[18May2026 04:44:08.269] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.twig snap sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.270] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.leaves rustling sfx playrate modifier was corrected from null to its default, 24000.0. 
+[18May2026 04:44:08.270] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.leaves rustling sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.270] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.wood knocking sfx playrate modifier was corrected from null to its default, 30000.0. 
+[18May2026 04:44:08.270] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.wood knocking sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.270] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.bone cracking sfx playrate modifier was corrected from null to its default, 36000.0. 
+[18May2026 04:44:08.270] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.bone cracking sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.271] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.breath sfx playrate modifier was corrected from null to its default, 60000.0. 
+[18May2026 04:44:08.271] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.breath sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.271] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.long breath sfx playrate modifier was corrected from null to its default, 72000.0. 
+[18May2026 04:44:08.271] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.long breath sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.271] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.tree falling sfx playrate modifier was corrected from null to its default, 126000.0. 
+[18May2026 04:44:08.271] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Sounds.tree falling sfx playing was corrected from null to its default, true. 
+[18May2026 04:44:08.272] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.272] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.paranoia event happening was corrected from null to its default, true. 
+[18May2026 04:44:08.272] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.paranoia eventrate modifier was corrected from null to its default, 36000.0. 
+[18May2026 04:44:08.273] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.masked sleeping event happening was corrected from null to its default, true. 
+[18May2026 04:44:08.273] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.masked sleeping eventrate modifier was corrected from null to its default, 5.0. 
+[18May2026 04:44:08.273] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.torch removal event happening was corrected from null to its default, true. 
+[18May2026 04:44:08.273] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.torch removal eventrate modifier was corrected from null to its default, 32000.0. 
+[18May2026 04:44:08.273] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.masked intruder event happening was corrected from null to its default, true. 
+[18May2026 04:44:08.273] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.masked intruder eventrate modifier was corrected from null to its default, 30000.0. 
+[18May2026 04:44:08.274] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.jumpscare after murdering animals event happening was corrected from null to its default, true. 
+[18May2026 04:44:08.274] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.jumpscare after murdering animals eventrate modifier was corrected from null to its default, 100.0. 
+[18May2026 04:44:08.274] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.dead body event happening was corrected from null to its default, true. 
+[18May2026 04:44:08.274] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.deadbody event minimum cooldown was corrected from null to its default, 72000.0. 
+[18May2026 04:44:08.274] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Events.deadbody event maximum cooldown was corrected from null to its default, 120000.0. 
+[18May2026 04:44:08.275] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:08.275] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects.red fog enabled was corrected from null to its default, true. 
+[18May2026 04:44:08.275] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects.nighttime and rain enabled on decay spawn was corrected from null to its default, true. 
+[18May2026 04:44:08.275] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Visual Effects.particles enabled was corrected from null to its default, true. 
+[18May2026 04:44:08.351] [modloading-worker-0/INFO] [studio.lunareclipse.watching.Init/]: From The Fog Loaded Successfully!
+[18May2026 04:44:08.648] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key jeg:aiming for minecraft:player
+[18May2026 04:44:08.649] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key jeg:reloading for minecraft:player
+[18May2026 04:44:08.649] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key jeg:shooting for minecraft:player
+[18May2026 04:44:08.649] [main/INFO] [Framework/SYNCED_ENTITY_DATA]: Registered synced data key jeg:burst_count for minecraft:player
+[18May2026 04:44:09.105] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [sound_physics_remastered] Starting version check at https://update.maxhenkel.de/forge/sound_physics_remastered
+[18May2026 04:44:09.995] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [sound_physics_remastered] Found status: AHEAD Current: 1.20.1-1.5.1 Target: null
+[18May2026 04:44:09.996] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[18May2026 04:44:10.226] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: AHEAD Current: 47.4.20 Target: null
+[18May2026 04:44:10.226] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [mr_limesplatus_ending] Starting version check at https://api.modrinth.com/updates/MCnBYP0b/forge_updates.json
+[18May2026 04:44:10.312] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [mr_limesplatus_ending] Found status: OUTDATED Current: 1-v1.1.0c Target: 1.1.0c+mod
+[18May2026 04:44:10.459] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[18May2026 04:44:10.579] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/workspaces/tarea/servidor_minecraft/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23171!/assets/.mcassetsroot' uses unexpected schema
+[18May2026 04:44:10.579] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/workspaces/tarea/servidor_minecraft/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23171!/data/.mcassetsroot' uses unexpected schema
+[18May2026 04:44:12.599] [Worker-Main-2/ERROR] [net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener/]: Couldn't parse data file minecraft:adventure/salvage_sherd from minecraft:advancements/adventure/salvage_sherd.json
+com.google.gson.JsonParseException: com.google.gson.stream.MalformedJsonException: Unterminated object at line 10 column 6 path $.criteria.desert_pyramid.trigger
+	at net.minecraft.util.GsonHelper.m_13780_(GsonHelper.java:526) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.util.GsonHelper.m_263475_(GsonHelper.java:531) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.util.GsonHelper.m_13776_(GsonHelper.java:581) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener.m_278771_(SimpleJsonResourceReloadListener.java:41) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener.m_5944_(SimpleJsonResourceReloadListener.java:29) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener.m_5944_(SimpleJsonResourceReloadListener.java:17) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.m_10786_(SimplePreparableReloadListener.java:11) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?]
+Caused by: com.google.gson.stream.MalformedJsonException: Unterminated object at line 10 column 6 path $.criteria.desert_pyramid.trigger
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1657) ~[gson-2.10.jar%2372!/:?]
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:500) ~[gson-2.10.jar%2372!/:?]
+	at com.google.gson.stream.JsonReader.hasNext(JsonReader.java:422) ~[gson-2.10.jar%2372!/:?]
+	at com.google.gson.internal.bind.TypeAdapters$28.read(TypeAdapters.java:779) ~[gson-2.10.jar%2372!/:?]
+	at com.google.gson.internal.bind.TypeAdapters$28.read(TypeAdapters.java:725) ~[gson-2.10.jar%2372!/:?]
+	at com.google.gson.internal.bind.TypeAdapters$34$1.read(TypeAdapters.java:1007) ~[gson-2.10.jar%2372!/:?]
+	at net.minecraft.util.GsonHelper.m_13780_(GsonHelper.java:524) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	... 13 more
+[18May2026 04:44:12.894] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:abstract_gun'
+[18May2026 04:44:12.897] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:revolver'
+[18May2026 04:44:12.902] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:waterpipe_shotgun'
+[18May2026 04:44:12.907] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:custom_smg'
+[18May2026 04:44:12.909] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:double_barrel_shotgun'
+[18May2026 04:44:12.916] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:semi_auto_pistol'
+[18May2026 04:44:12.920] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:semi_auto_rifle'
+[18May2026 04:44:12.925] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:assault_rifle'
+[18May2026 04:44:12.926] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:pump_shotgun'
+[18May2026 04:44:12.929] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:combat_pistol'
+[18May2026 04:44:12.934] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:burst_rifle'
+[18May2026 04:44:12.936] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:combat_rifle'
+[18May2026 04:44:12.938] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:bolt_action_rifle'
+[18May2026 04:44:12.939] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:flare_gun'
+[18May2026 04:44:12.940] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:repeating_shotgun'
+[18May2026 04:44:12.943] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:infantry_rifle'
+[18May2026 04:44:12.951] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:service_rifle'
+[18May2026 04:44:12.954] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:blossom_rifle'
+[18May2026 04:44:12.955] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:holy_shotgun'
+[18May2026 04:44:12.960] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:atlantean_spear'
+[18May2026 04:44:12.961] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:typhoonee'
+[18May2026 04:44:12.962] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:hollenfire_mk2'
+[18May2026 04:44:12.966] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:soulhunter_mk2'
+[18May2026 04:44:12.967] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:subsonic_rifle'
+[18May2026 04:44:12.969] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:supersonic_shotgun'
+[18May2026 04:44:12.970] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:hypersonic_cannon'
+[18May2026 04:44:12.971] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:rocket_launcher'
+[18May2026 04:44:12.972] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:primitive_bow'
+[18May2026 04:44:12.974] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:compound_bow'
+[18May2026 04:44:12.975] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:grenade_launcher'
+[18May2026 04:44:12.976] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:light_machine_gun'
+[18May2026 04:44:12.977] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:flamethrower'
+[18May2026 04:44:12.979] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:minigun'
+[18May2026 04:44:12.980] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg:finger_gun'
+[18May2026 04:44:12.982] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg_cfg:primitive_blowpipe'
+[18May2026 04:44:12.982] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg_cfg:fire_sweeper'
+[18May2026 04:44:12.983] [Worker-Main-2/INFO] [jeg/]: Registered gun 'jeg_cfg:vindicator_smg'
+[18May2026 04:44:13.107] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 12 recipes
+[18May2026 04:44:13.108] [main/ERROR] [net.minecraft.server.ServerFunctionLibrary/]: Failed to load function watching:check
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Unknown or incomplete command, see below for error at position 0: <--[HERE]
+	at net.minecraft.commands.CommandFunction.m_77984_(CommandFunction.java:63) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at net.minecraft.server.ServerFunctionLibrary.m_214320_(ServerFunctionLibrary.java:83) ~[server-1.20.1-20230612.114412-srg.jar%23171!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	... 6 more
+[18May2026 04:44:13.128] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/transportation/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.130] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/make_a_sign_glow: Failed to parse 'location' field
+[18May2026 04:44:13.131] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/transportation/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.135] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/food/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.138] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/tools/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.139] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:nether/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.144] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/redstone/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.151] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:nether/charge_respawn_anchor: Failed to parse 'location' field
+[18May2026 04:44:13.152] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/wax_off: Failed to parse 'location' field
+[18May2026 04:44:13.152] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/redstone/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.155] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:adventure/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.158] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/brewing/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.160] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/building_blocks/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.160] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/allay_deliver_cake_to_note_block: Failed to parse 'location' field
+[18May2026 04:44:13.161] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement obs:ob/farmer: Failed to parse 'location' field
+[18May2026 04:44:13.162] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:end/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.162] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/wax_on: Failed to parse 'location' field
+[18May2026 04:44:13.162] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:adventure/play_jukebox_in_meadows: Failed to parse 'location' field
+[18May2026 04:44:13.165] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:end/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.166] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/safely_harvest_honey: Failed to parse 'location' field
+[18May2026 04:44:13.167] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/food/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.168] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:story/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.169] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/decorations/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.170] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.172] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement obs:ob/plant: Failed to parse 'location' field
+[18May2026 04:44:13.172] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/misc/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.176] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/brewing/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.177] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.179] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/decorations/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.182] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/combat/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.183] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.184] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement obs:ob/wifi: Failed to parse 'location' field
+[18May2026 04:44:13.190] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.190] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:nether/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.192] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:story/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.194] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/plant_seed: Failed to parse 'location' field
+[18May2026 04:44:13.196] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/misc/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.197] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:husbandry/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.197] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:nether/use_lodestone: Failed to parse 'location' field
+[18May2026 04:44:13.198] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/combat/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.199] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:adventure/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.200] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/building_blocks/_all: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.200] [main/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement minecraft:recipes/tools/_list: Missing criteria, expected to find a JsonObject
+[18May2026 04:44:13.221] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:husbandry/allay_deliver_item_to_player: Task Advancement{parentId=minecraft:, display=net.minecraft.advancements.DisplayInfo@5db9f9d0, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={allay_deliver_item_to_player=net.minecraft.advancements.Criterion@714c18d2}, requirements=[[allay_deliver_item_to_player]], sends_telemetry_event=false}
+[18May2026 04:44:13.221] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:husbandry/ride_a_boat_with_a_goat: Task Advancement{parentId=minecraft:, display=net.minecraft.advancements.DisplayInfo@4d8581a6, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={ride_a_boat_with_a_goat=net.minecraft.advancements.Criterion@2b61433f}, requirements=[[ride_a_boat_with_a_goat]], sends_telemetry_event=false}
+[18May2026 04:44:13.221] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:nether/all_potions: Task Advancement{parentId=minecraft:, display=net.minecraft.advancements.DisplayInfo@6295cf18, rewards=AdvancementRewards{experience=100, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={all_effects=net.minecraft.advancements.Criterion@43cc10ce}, requirements=[[all_effects]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement obs:ob/holy_cow: Task Advancement{parentId=obs:ob/milk, display=net.minecraft.advancements.DisplayInfo@6664a293, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={cow=net.minecraft.advancements.Criterion@458d94f1}, requirements=[[cow]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:end/levitate: Task Advancement{parentId=minecraft:end/find_end_city, display=net.minecraft.advancements.DisplayInfo@3fae07c7, rewards=AdvancementRewards{experience=50, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={levitated=net.minecraft.advancements.Criterion@16ad26df}, requirements=[[levitated]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:nether/all_effects: Task Advancement{parentId=minecraft:nether/all_potions, display=net.minecraft.advancements.DisplayInfo@7c814af, rewards=AdvancementRewards{experience=1000, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={all_effects=net.minecraft.advancements.Criterion@78ac4157}, requirements=[[all_effects]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:end/find_end_city: Task Advancement{parentId=minecraft:end/enter_end_gateway, display=net.minecraft.advancements.DisplayInfo@48351e32, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={in_city=net.minecraft.advancements.Criterion@5289589a}, requirements=[[in_city]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:end/enter_end_gateway: Task Advancement{parentId=minecraft:, display=net.minecraft.advancements.DisplayInfo@43a8f206, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={entered_end_gateway=net.minecraft.advancements.Criterion@5b7d2f61}, requirements=[[entered_end_gateway]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement obs:ob/villager: Task Advancement{parentId=obs:ob/holy_cow, display=net.minecraft.advancements.DisplayInfo@6b31991a, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={villager=net.minecraft.advancements.Criterion@5985a53a}, requirements=[[villager]], sends_telemetry_event=false}
+[18May2026 04:44:13.222] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement obs:ob/button: Task Advancement{parentId=obs:ob/farmer, display=net.minecraft.advancements.DisplayInfo@184dbd1e, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={button=net.minecraft.advancements.Criterion@6c957758}, requirements=[[button]], sends_telemetry_event=false}
+[18May2026 04:44:13.223] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:end/elytra: Task Advancement{parentId=minecraft:end/find_end_city, display=net.minecraft.advancements.DisplayInfo@5a54c934, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={elytra=net.minecraft.advancements.Criterion@1d3c4a91}, requirements=[[elytra]], sends_telemetry_event=false}
+[18May2026 04:44:13.223] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:husbandry/obtain_netherite_hoe: Task Advancement{parentId=minecraft:husbandry/plant_seed, display=net.minecraft.advancements.DisplayInfo@93c089a, rewards=AdvancementRewards{experience=100, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={netherite_hoe=net.minecraft.advancements.Criterion@762bb3ee}, requirements=[[netherite_hoe]], sends_telemetry_event=false}
+[18May2026 04:44:13.223] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:husbandry/balanced_diet: Task Advancement{parentId=minecraft:, display=net.minecraft.advancements.DisplayInfo@6074b4dd, rewards=AdvancementRewards{experience=100, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={cooked_porkchop=net.minecraft.advancements.Criterion@4b6bdffe, chicken=net.minecraft.advancements.Criterion@76bab92b, honey_bottle=net.minecraft.advancements.Criterion@575362d2, cooked_mutton=net.minecraft.advancements.Criterion@12c4f6b9, sweet_berries=net.minecraft.advancements.Criterion@7455f30, chorus_fruit=net.minecraft.advancements.Criterion@2495dd12, cooked_beef=net.minecraft.advancements.Criterion@689c6ea0, baked_potato=net.minecraft.advancements.Criterion@5d582c34, beef=net.minecraft.advancements.Criterion@70495470, porkchop=net.minecraft.advancements.Criterion@7abe6a26, tropical_fish=net.minecraft.advancements.Criterion@71dcf2bf, beetroot_soup=net.minecraft.advancements.Criterion@6df9493c, apple=net.minecraft.advancements.Criterion@57297a27, spider_eye=net.minecraft.advancements.Criterion@5ecfc5be, potato=net.minecraft.advancements.Criterion@48108dd2, cooked_cod=net.minecraft.advancements.Criterion@6f078d45, rabbit=net.minecraft.advancements.Criterion@73e33ac0, poisonous_potato=net.minecraft.advancements.Criterion@5321e337, pumpkin_pie=net.minecraft.advancements.Criterion@1f138a9c, mutton=net.minecraft.advancements.Criterion@4c2d419e, pufferfish=net.minecraft.advancements.Criterion@267247e1, bread=net.minecraft.advancements.Criterion@7a162043, golden_apple=net.minecraft.advancements.Criterion@79d202f7, cookie=net.minecraft.advancements.Criterion@5fd58de2, rotten_flesh=net.minecraft.advancements.Criterion@6b2c94b6, suspicious_stew=net.minecraft.advancements.Criterion@20f3b5a8, glow_berries=net.minecraft.advancements.Criterion@495fdefb, dried_kelp=net.minecraft.advancements.Criterion@3a96e0af, salmon=net.minecraft.advancements.Criterion@35105a6f, melon_slice=net.minecraft.advancements.Criterion@873e790, beetroot=net.minecraft.advancements.Criterion@3fec5863, golden_carrot=net.minecraft.advancements.Criterion@327244a9, cooked_rabbit=net.minecraft.advancements.Criterion@586b3aa, cooked_chicken=net.minecraft.advancements.Criterion@12de8bed, enchanted_golden_apple=net.minecraft.advancements.Criterion@4f2cf695, mushroom_stew=net.minecraft.advancements.Criterion@6f5ba4d5, cod=net.minecraft.advancements.Criterion@5ff05177, rabbit_stew=net.minecraft.advancements.Criterion@39172887, cooked_salmon=net.minecraft.advancements.Criterion@11a7f96e, carrot=net.minecraft.advancements.Criterion@23689a83}, requirements=[[apple], [mushroom_stew], [bread], [porkchop], [cooked_porkchop], [golden_apple], [enchanted_golden_apple], [cod], [salmon], [tropical_fish], [pufferfish], [cooked_cod], [cooked_salmon], [cookie], [melon_slice], [beef], [cooked_beef], [chicken], [cooked_chicken], [rotten_flesh], [spider_eye], [carrot], [potato], [baked_potato], [poisonous_potato], [golden_carrot], [pumpkin_pie], [rabbit], [cooked_rabbit], [rabbit_stew], [mutton], [cooked_mutton], [chorus_fruit], [beetroot], [beetroot_soup], [dried_kelp], [suspicious_stew], [sweet_berries], [honey_bottle], [glow_berries]], sends_telemetry_event=false}
+[18May2026 04:44:13.223] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement minecraft:nether/fast_travel: Task Advancement{parentId=minecraft:, display=net.minecraft.advancements.DisplayInfo@31acd1c6, rewards=AdvancementRewards{experience=100, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={travelled=net.minecraft.advancements.Criterion@1f2a67fd}, requirements=[[travelled]], sends_telemetry_event=false}
+[18May2026 04:44:13.223] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement obs:ob/ender: Task Advancement{parentId=obs:ob/golem, display=net.minecraft.advancements.DisplayInfo@522cd197, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={overender=net.minecraft.advancements.Criterion@1e7551a0, endender=net.minecraft.advancements.Criterion@6b4f285b, netherender=net.minecraft.advancements.Criterion@26cb3673}, requirements=[[overender], [netherender], [endender]], sends_telemetry_event=false}
+[18May2026 04:44:13.223] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement obs:ob/golem: Task Advancement{parentId=obs:ob/villager, display=net.minecraft.advancements.DisplayInfo@26e32ea5, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={villager=net.minecraft.advancements.Criterion@1acb8e37}, requirements=[[villager]], sends_telemetry_event=false}
+[18May2026 04:44:13.224] [main/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement obs:ob/milk: Task Advancement{parentId=obs:ob/farmer, display=net.minecraft.advancements.DisplayInfo@64a62a3b, rewards=AdvancementRewards{experience=0, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5bb7102e}, criteria={milky=net.minecraft.advancements.Criterion@225aaaae}, requirements=[[milky]], sends_telemetry_event=false}
+[18May2026 04:44:13.224] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1496 advancements
+[18May2026 04:44:13.228] [main/INFO] [placebo/]: Registered 0 additional recipes.
+[18May2026 04:44:13.246] [main/INFO] [placebo/]: Registered 4 gear_sets.
+[18May2026 04:44:13.273] [main/INFO] [Gateways to Eternity/]: Registered 7 gateways.
+[18May2026 04:44:13.945] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[18May2026 04:44:13.946] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[18May2026 04:44:13.946] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[18May2026 04:44:13.946] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[18May2026 04:44:14.094] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[18May2026 04:44:14.139] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using epoll channel type
+[18May2026 04:44:14.298] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18May2026 04:44:14.299] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[18May2026 04:44:14.299] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18May2026 04:44:14.299] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[18May2026 04:44:14.318] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/themimic_er-server.toml is not correct. Correcting
+[18May2026 04:44:14.319] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.319] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.319] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_min was corrected from null to its default, 300. 
+[18May2026 04:44:14.320] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_max was corrected from null to its default, 600. 
+[18May2026 04:44:14.320] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_cooldown_chance was corrected from null to its default, 0.4. 
+[18May2026 04:44:14.320] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_cooldown was corrected from null to its default, 1200. 
+[18May2026 04:44:14.321] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Noise was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.321] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Noise.reset_noise_min was corrected from null to its default, 240. 
+[18May2026 04:44:14.321] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Noise.reset_noise_max was corrected from null to its default, 360. 
+[18May2026 04:44:14.322] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Leave was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.322] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Leave.time_until_leave was corrected from null to its default, 300. 
+[18May2026 04:44:14.322] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Leave.time_until_leave_chase was corrected from null to its default, 30. 
+[18May2026 04:44:14.323] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.surface_timer_multiplier was corrected from null to its default, 1.0. 
+[18May2026 04:44:14.324] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.324] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.spawn_chance_per_tick was corrected from null to its default, 0.05. 
+[18May2026 04:44:14.324] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.spawn_height was corrected from null to its default, 500. 
+[18May2026 04:44:14.325] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.allow_surface_spawn was corrected from null to its default, true. 
+[18May2026 04:44:14.325] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.sky_light_level was corrected from null to its default, 15. 
+[18May2026 04:44:14.325] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.block_light_level was corrected from null to its default, 10. 
+[18May2026 04:44:14.326] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.maximum_amount was corrected from null to its default, 3. 
+[18May2026 04:44:14.327] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.spawn_distance was corrected from null to its default, 32. 
+[18May2026 04:44:14.327] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.check_path_to_spawn was corrected from null to its default, true. 
+[18May2026 04:44:14.328] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Dimensions was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.329] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Dimensions.dimension_whitelist was corrected from null to its default, [minecraft:overworld]. 
+[18May2026 04:44:14.331] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.331] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes.override_biome_datapack_config was corrected from null to its default, true. 
+[18May2026 04:44:14.331] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes.surface_biomes_is_whitelist was corrected from null to its default, false. 
+[18May2026 04:44:14.332] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes.surface_biomes was corrected from null to its default, []. 
+[18May2026 04:44:14.333] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.333] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.spotting_range was corrected from null to its default, 64. 
+[18May2026 04:44:14.334] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.can_disable_shields was corrected from null to its default, false. 
+[18May2026 04:44:14.334] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.can_climb was corrected from null to its default, true. 
+[18May2026 04:44:14.334] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.can_break_door was corrected from null to its default, true. 
+[18May2026 04:44:14.335] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.break_door_time was corrected from null to its default, 4. 
+[18May2026 04:44:14.335] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.allow_riding was corrected from null to its default, false. 
+[18May2026 04:44:14.335] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.target_invisible was corrected from null to its default, true. 
+[18May2026 04:44:14.336] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.337] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.maximum_health was corrected from null to its default, 60.0. 
+[18May2026 04:44:14.337] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.attack_damage was corrected from null to its default, 6.0. 
+[18May2026 04:44:14.337] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.attack_speed was corrected from null to its default, 0.35. 
+[18May2026 04:44:14.338] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.movement_speed was corrected from null to its default, 0.5. 
+[18May2026 04:44:14.338] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.depth_strider_bonus was corrected from null to its default, 1.5. 
+[18May2026 04:44:14.339] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Misc was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.339] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Misc.only_play_noise_to_target was corrected from null to its default, false. 
+[18May2026 04:44:14.341] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/jeg-server.toml is not correct. Correcting
+[18May2026 04:44:14.342] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.342] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.grenade was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.342] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.grenade.alphaOverlay was corrected from null to its default, 255. 
+[18May2026 04:44:14.343] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.grenade.alphaFadeThreshold was corrected from null to its default, 40. 
+[18May2026 04:44:14.343] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.grenade.soundPercentage was corrected from null to its default, 0.05. 
+[18May2026 04:44:14.343] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.grenade.soundFadeThreshold was corrected from null to its default, 90. 
+[18May2026 04:44:14.344] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.grenade.ringVolume was corrected from null to its default, 1.0. 
+[18May2026 04:44:14.344] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.audio was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.345] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.audio.gunShotMaxDistance was corrected from null to its default, 100.0. 
+[18May2026 04:44:14.345] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.audio.reloadMaxDistance was corrected from null to its default, 24.0. 
+[18May2026 04:44:14.345] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.enableCameraRecoil was corrected from null to its default, true. 
+[18May2026 04:44:14.346] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.cooldownThreshold was corrected from null to its default, 0. 
+[18May2026 04:44:14.346] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.experimental was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.346] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.experimental.forceDyeableAttachments was corrected from null to its default, false. 
+[18May2026 04:44:14.348] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/goat_man-server.toml is not correct. Correcting
+[18May2026 04:44:14.348] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.346] [Thread-2/INFO] [de.cadentem.themimic_er.Mimicer/]: Server configuration has been reloaded
+[18May2026 04:44:14.349] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.349] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_min was corrected from null to its default, 400. 
+[18May2026 04:44:14.350] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_max was corrected from null to its default, 800. 
+[18May2026 04:44:14.350] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_cooldown_chance was corrected from null to its default, 0.05. 
+[18May2026 04:44:14.350] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Spawn.can_spawn_cooldown was corrected from null to its default, 1200. 
+[18May2026 04:44:14.350] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Noise was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.351] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Noise.reset_noise_min was corrected from null to its default, 340. 
+[18May2026 04:44:14.351] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Noise.reset_noise_max was corrected from null to its default, 460. 
+[18May2026 04:44:14.351] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Leave was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.352] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Leave.time_until_leave was corrected from null to its default, 200. 
+[18May2026 04:44:14.352] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.Leave.time_until_leave_chase was corrected from null to its default, 25. 
+[18May2026 04:44:14.352] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Timers.surface_timer_multiplier was corrected from null to its default, 1.0. 
+[18May2026 04:44:14.353] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.353] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.spawn_chance_per_tick was corrected from null to its default, 0.05. 
+[18May2026 04:44:14.353] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.spawn_height was corrected from null to its default, 500. 
+[18May2026 04:44:14.354] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.allow_surface_spawn was corrected from null to its default, true. 
+[18May2026 04:44:14.354] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.sky_light_level was corrected from null to its default, 14. 
+[18May2026 04:44:14.354] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.block_light_level was corrected from null to its default, 14. 
+[18May2026 04:44:14.355] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.maximum_amount was corrected from null to its default, 2. 
+[18May2026 04:44:14.355] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.spawn_distance was corrected from null to its default, 18. 
+[18May2026 04:44:14.355] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.check_path_to_spawn was corrected from null to its default, true. 
+[18May2026 04:44:14.355] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Dimensions was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.356] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Dimensions.dimension_whitelist was corrected from null to its default, [minecraft:overworld]. 
+[18May2026 04:44:14.356] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.356] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes.override_biome_datapack_config was corrected from null to its default, true. 
+[18May2026 04:44:14.357] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes.surface_biomes_is_whitelist was corrected from null to its default, false. 
+[18May2026 04:44:14.357] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Spawn Conditions.Biomes.surface_biomes was corrected from null to its default, [minecraft:desert, minecraft:badlands, minecraft:eroded_badlands, minecraft:wooded_badlands, minecraft:savanna, minecraft:savanna_plateau, minecraft:windswept_savanna, minecraft:mangrove_swamp]. 
+[18May2026 04:44:14.358] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.358] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.spotting_range was corrected from null to its default, 100. 
+[18May2026 04:44:14.359] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.can_climb was corrected from null to its default, true. 
+[18May2026 04:44:14.359] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.allow_riding was corrected from null to its default, false. 
+[18May2026 04:44:14.359] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Behaviour.target_invisible was corrected from null to its default, false. 
+[18May2026 04:44:14.360] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.360] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.maximum_armor was corrected from null to its default, 20.0. 
+[18May2026 04:44:14.361] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.maximum_health was corrected from null to its default, 100.0. 
+[18May2026 04:44:14.361] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.attack_damage was corrected from null to its default, 5.0. 
+[18May2026 04:44:14.361] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.movement_speed was corrected from null to its default, 0.6. 
+[18May2026 04:44:14.362] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Attributes.depth_strider_bonus was corrected from null to its default, 2.0. 
+[18May2026 04:44:14.362] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Misc was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.363] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key Misc.only_play_noise_to_target was corrected from null to its default, false. 
+[18May2026 04:44:14.365] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/forge-server.toml is not correct. Correcting
+[18May2026 04:44:14.365] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.365] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringBlockEntities was corrected from null to its default, false. 
+[18May2026 04:44:14.366] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.removeErroringEntities was corrected from null to its default, false. 
+[18May2026 04:44:14.366] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.fullBoundingBoxLadders was corrected from null to its default, false. 
+[18May2026 04:44:14.366] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.zombieBaseSummonChance was corrected from null to its default, 0.1. 
+[18May2026 04:44:14.367] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.zombieBabyChance was corrected from null to its default, 0.05. 
+[18May2026 04:44:14.367] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.permissionHandler was corrected from null to its default, forge:default_handler. 
+[18May2026 04:44:14.367] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.advertiseDedicatedServerToLan was corrected from null to its default, true. 
+[18May2026 04:44:14.368] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server.useItemWithDurationZero was corrected from null to its default, false. 
+[18May2026 04:44:14.370] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/yes_steve_model-server.toml is not correct. Correcting
+[18May2026 04:44:14.371] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key DefaultModelId was corrected from null to its default, default. 
+[18May2026 04:44:14.372] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key DefaultModelTexture was corrected from null to its default, default. 
+[18May2026 04:44:14.372] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key CanSwitchModel was corrected from null to its default, true. 
+[18May2026 04:44:14.366] [Thread-2/INFO] [de.cadentem.goat_man.GoatMan/]: Server configuration has been reloaded
+[18May2026 04:44:14.373] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key ClientNotDisplayModels was corrected from null to its default, []. 
+[18May2026 04:44:14.376] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server_scheduler was corrected from null to its default, SimpleCommentedConfig:{}. 
+[18May2026 04:44:14.376] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server_scheduler.ThreadCount was corrected from null to its default, 0. 
+[18May2026 04:44:14.377] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server_scheduler.BandwidthLimit was corrected from null to its default, 5. 
+[18May2026 04:44:14.377] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server_scheduler.PlayerSyncTimeout was corrected from null to its default, 0. 
+[18May2026 04:44:14.378] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server_scheduler.LowBandwidthUsage was corrected from null to its default, false. 
+[18May2026 04:44:14.379] [Server thread/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key server_scheduler.AcceptSoundFX was corrected from null to its default, 0. 
+[18May2026 04:44:14.450] [Server thread/INFO] [Framework/]: Loading server configs...
+[18May2026 04:44:14.464] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[18May2026 04:44:15.182] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[18May2026 04:44:19.578] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.599] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.613] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.622] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.634] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.647] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.660] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.669] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.674] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:19.685] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:20.189] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:20.683] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[18May2026 04:44:21.183] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 44%
+[18May2026 04:44:21.508] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 6325 ms
+[18May2026 04:44:21.509] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (7.192s)! For help, type "help"
+[18May2026 04:44:21.550] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[18May2026 04:48:03.364] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: elbbtick2142[/10.241.225.209:29301] logged in with entity id 5 at (0.5, 61.0, 0.5)
+[18May2026 04:48:03.413] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: elbbtick2142 joined the game
+[18May2026 04:48:03.673] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: elbbtick2142 has completed the challenge [Welcome to OneBlock]
+[18May2026 04:48:37.579] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Pazitaxd956[/10.241.219.77:56931] logged in with entity id 8 at (0.5, 61.0, 0.5)
+[18May2026 04:48:37.590] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Pazitaxd956 joined the game
+[18May2026 04:48:37.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Pazitaxd956 has completed the challenge [Welcome to OneBlock]
+[18May2026 04:50:03.955] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Pazitaxd956> mucha ropa
+[18May2026 04:50:15.976] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Pazitaxd956> sacale la ropa
+[18May2026 04:50:43.262] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: elbbtick2142 has completed the challenge [Progress]
+[18May2026 04:50:43.263] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Pazitaxd956 has completed the challenge [Progress]
+[18May2026 04:51:05.093] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Pazitaxd956> y como le saco la ropa a las waifus xd
+[18May2026 04:54:05.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Pazitaxd956> como se le encuera ;p
+[18May2026 04:54:15.007] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Made elbbtick2142 a server operator
+[18May2026 04:54:30.038] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [elbbtick2142: Set the world border to 6000000.0 block(s) wide]
+[18May2026 04:55:10.787] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: 💀 A bloodmoon is rising... Beware of the monsters... 💀
+[18May2026 04:58:41.933] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: elbbtick2142 lost connection: Disconnected
+[18May2026 04:58:42.575] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: elbbtick2142 left the game
